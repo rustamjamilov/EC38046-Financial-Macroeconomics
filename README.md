@@ -2,7 +2,7 @@
 
 Rustam Jamilov, Banking and Financial Macroeconomics (PhD), Stockholm University, Fall 2026
 
-Code for Lecture 1, the financial accelerator. The code solves the model of Bernanke, Gertler, and Gilchrist (1999) and produces every figure shown in the slides. Comments in the code refer to equation numbers in the paper.
+Code for Lecture 1 - Financial Accelerator. The code solves Bernanke, Gertler, and Gilchrist (1999) and produces every figure shown in the slides. Comments in the code refer to equation numbers in the paper.
 
 ## Requirements
 
@@ -25,4 +25,4 @@ In `run_bgg.m`, change the `addpath` line to your Dynare installation. Run the s
 | `cost_of_funds.m` | Firm-level cost of funds and demand for capital, Figure 1 of the paper |
 | `lender_return.m` | Lender's expected return against the default cutoff, the diagram after Eq. (3.4) |
 
-Without the accelerator, the premium elasticity nu is set to zero, so the premium stays at its steady state, and entrepreneurial consumption no longer tracks net worth. Both versions share the same steady state.
+Without the financial accelerator, the premium elasticity \nu is set to zero, the premium stays at its steady-state level, and entrepreneurial consumption no longer follows net worth. Both versions share the same steady state.
