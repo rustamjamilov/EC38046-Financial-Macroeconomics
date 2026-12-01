@@ -1,13 +1,6 @@
-# Teaching code
+# Lecture 1 - Financial Accelerator
 
-Rustam Jamilov, Banking and Financial Macroeconomics (PhD), Stockholm University, Fall 2026
-
-Code for Lecture 1 - Financial Accelerator. The code solves Bernanke, Gertler, and Gilchrist (1999) and produces every figure shown in the slides. Comments in the code refer to equation numbers in the paper.
-
-## Requirements
-
-- MATLAB with the Statistics and Optimization toolboxes (tested with R2024b)
-- Dynare (tested with 5.0), https://www.dynare.org
+The code solves Bernanke, Gertler, and Gilchrist (1999) and produces every figure shown in the slides. Comments in the code refer to equation numbers in the paper.
 
 In `run_bgg.m`, change the `addpath` line to your Dynare installation. Run the script from the `Lecture 1` folder. Figures are written to `Lecture 1/figures/`.
 
