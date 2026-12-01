@@ -1,8 +1,8 @@
-# Replication code
+# Teaching code
 
 Rustam Jamilov, Banking and Financial Macroeconomics (PhD), Stockholm University, Fall 2026
 
-Replication code for Lecture 1, the financial accelerator. The code solves the model of Bernanke, Gertler, and Gilchrist (1999) and produces every figure shown in the slides. Comments in the code refer to equation numbers in the paper.
+Code for Lecture 1, the financial accelerator. The code solves the model of Bernanke, Gertler, and Gilchrist (1999) and produces every figure shown in the slides. Comments in the code refer to equation numbers in the paper.
 
 ## Requirements
 
