@@ -9,7 +9,7 @@ Code for Lecture 1 - Financial Accelerator. The code solves Bernanke, Gertler, a
 - MATLAB with the Statistics and Optimization toolboxes (tested with R2024b)
 - Dynare (tested with 5.0), https://www.dynare.org
 
-In `run_bgg.m`, change the `addpath` line to your Dynare installation. Run the script from the `BGG` folder. Figures are written to `BGG/figures/`.
+In `run_bgg.m`, change the `addpath` line to your Dynare installation. Run the script from the `Lecture 1` folder. Figures are written to `Lecture 1/figures/`.
 
 ## BGG: Bernanke, Gertler, and Gilchrist (1999)
 
